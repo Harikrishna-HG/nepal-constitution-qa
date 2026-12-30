@@ -1,0 +1,302 @@
+{
+ "test-01": {
+  "text": "The House of Representatives of Nepal has 275 members.",
+  "found": true,
+  "seconds": 0.8
+ },
+ "test-02": {
+  "text": "To vote for the House of Representatives in Nepal, a person must be at least 18 years old.",
+  "found": true,
+  "seconds": 1.3
+ },
+ "test-03": {
+  "text": "The minimum age to become President of Nepal is 35 years.",
+  "found": true,
+  "seconds": 0.9
+ },
+ "test-04": {
+  "text": "The President of Nepal stays in office for five years.",
+  "found": true,
+  "seconds": 0.7
+ },
+ "test-05": {
+  "text": "No, a law in Nepal cannot allow the death penalty. The Constitution of Nepal, particularly Article 10, prohibits the death penalty, and the Nepalese government has officially abolished capital punishment.",
+  "found": true,
+  "seconds": 2.3
+ },
+ "test-06": {
+  "text": "In Nepal, under the Constitution, a person who is arrested must be brought before a judge within 24 hours of arrest, as mandated by Article 22 of the Constitution of Nepal, which guarantees the right to a fair trial and protection against arbitrary detention.",
+  "found": true,
+  "seconds": 3.0
+ },
+ "test-07": {
+  "text": "School education in Nepal is free up to the secondary level, which includes grades 1 to 10.",
+  "found": true,
+  "seconds": 1.3
+ },
+ "test-08": {
+  "text": "The President of Nepal is elected by an electoral college consisting of the members of the Parliament and the local bodies. This is as per Article 48 of the Constitution of Nepal.",
+  "found": true,
+  "seconds": 2.1
+ },
+ "test-09": {
+  "text": "NOT_FOUND",
+  "found": false,
+  "seconds": 0.2
+ },
+ "test-10": {
+  "text": "The National Assembly of Nepal consists of 275 members.",
+  "found": true,
+  "seconds": 0.8
+ },
+ "test-11": {
+  "text": "There is no specific constitutional requirement stating how long after a Prime Minister's appointment Parliament must wait before bringing a no-confidence motion. A no-confidence motion can be introduced at any time, even immediately after the appointment, as long as it meets the procedural requirements under the Constitution of Nepal.",
+  "found": true,
+  "seconds": 3.1
+ },
+ "test-12": {
+  "text": "The Constitution of Nepal does not provide for impeachment of the President. Therefore, no majority is required as this process does not exist under the current constitutional framework. NOT_FOUND",
+  "found": false,
+  "seconds": 1.9
+ },
+ "test-13": {
+  "text": "The Constitution of Nepal does not specify a number of days a Prime Minister leading a coalition has to win a vote of confidence. The requirement is typically determined by the Parliament and procedural rules, not a fixed number of days. NOT_FOUND",
+  "found": false,
+  "seconds": 2.7
+ },
+ "test-14": {
+  "text": "When Parliament is not sitting, the President of Nepal can issue an ordinance on the advice of the Council of Ministers, subject to the condition that the ordinance must be approved by Parliament within four weeks of its reassembly.",
+  "found": true,
+  "seconds": 2.5
+ },
+ "test-15": {
+  "text": "The Finance Minister of Nepal must present the annual budget to the Parliament within 30 days of the commencement of the fiscal year, which typically starts on April 1. However, the exact date may vary slightly depending on the parliamentary calendar.",
+  "found": true,
+  "seconds": 2.7
+ },
+ "test-16": {
+  "text": "The Supreme Court of Nepal can have a maximum of 11 permanent judges apart from the Chief Justice.",
+  "found": true,
+  "seconds": 1.3
+ },
+ "test-17": {
+  "text": "The Chief Justice of Nepal can serve a maximum of two consecutive terms of six years each, as provided under the Constitution of Nepal. However, the exact tenure and term limits may be subject to constitutional amendments or judicial interpretations.",
+  "found": true,
+  "seconds": 2.5
+ },
+ "test-18": {
+  "text": "Supreme Court judges in Nepal must retire at the age of 65. This retirement age is stipulated under the Constitution of Nepal.",
+  "found": true,
+  "seconds": 1.6
+ },
+ "test-19": {
+  "text": "The number of judges on a Constitutional Bench in Nepal can vary, but typically, it consists of a minimum of three judges, as per the Constitution of Nepal. However, the exact number may be determined by the Supreme Court based on the complexity of the case.",
+  "found": true,
+  "seconds": 2.9
+ },
+ "test-20": {
+  "text": "The Judicial Council of Nepal is chaired by the Chief Justice of Nepal.",
+  "found": true,
+  "seconds": 0.9
+ },
+ "test-21": {
+  "text": "The head of a province in Nepal is appointed by the President of Nepal on the recommendation of the Provincial Assembly.",
+  "found": true,
+  "seconds": 1.3
+ },
+ "test-22": {
+  "text": "In Nepal's constitutional framework, 50% of the members of the provincial assemblies are elected by proportional representation. This is part of the 2015 Constitution, which established a federal structure with elected provincial assemblies.",
+  "found": true,
+  "seconds": 2.5
+ },
+ "test-23": {
+  "text": "The Constitution of Nepal does not specify an age requirement to run for head of a village council. Such requirements are typically set by local laws or regulations, not the national constitution. NOT_FOUND",
+  "found": false,
+  "seconds": 2.1
+ },
+ "test-24": {
+  "text": "The Anti-Corruption Commission (CIAA) in Nepal is headed by a single Commissioner. Therefore, only one commissioner runs the CIAA.",
+  "found": true,
+  "seconds": 1.7
+ },
+ "test-25": {
+  "text": "The supreme commander of the army in Nepal is the President of Nepal.",
+  "found": true,
+  "seconds": 0.9
+ },
+ "test-26": {
+  "text": "The National Defense Council of Nepal is chaired by the President of Nepal.",
+  "found": true,
+  "seconds": 0.9
+ },
+ "test-27": {
+  "text": "Under the Constitution of Nepal, a declared state of emergency must be submitted to Parliament for approval within 30 days of declaration. If Parliament does not approve it within this period, the emergency is automatically terminated.",
+  "found": true,
+  "seconds": 2.4
+ },
+ "test-28": {
+  "text": "Yes, the Constitution of Nepal includes certain provisions that cannot be amended, such as the fundamental principles and the provisions related to the sovereignty and independence of the nation, which are protected from amendment to preserve the foundational values of the state. Specifically, Article 1(2) and other core principles enshrined in the Constitution are considered inviolable and cannot be altered by amendment.",
+  "found": true,
+  "seconds": 4.2
+ },
+ "test-29": {
+  "text": "The President of Nepal has the power to pardon a convicted criminal, as granted under Article 81 of the Constitution of Nepal. This power is exercised on the advice of the Government, and it includes the authority to grant pardons, reprieves, or commutations of sentences.",
+  "found": true,
+  "seconds": 3.2
+ },
+ "test-30": {
+  "text": "The Constitutional Council of Nepal is chaired by the President of Nepal.",
+  "found": true,
+  "seconds": 0.8
+ },
+ "test-31": {
+  "text": "The capital of Nepal is Kathmandu.",
+  "found": true,
+  "seconds": 0.6
+ },
+ "test-32": {
+  "text": "No, a Nepali citizen with a US green card cannot be elected to office in Nepal. In Nepal, only citizens of Nepal are eligible to be elected to office, regardless of their foreign residency or citizenship status.",
+  "found": true,
+  "seconds": 2.4
+ },
+ "test-33": {
+  "text": "The child acquires Nepali citizenship automatically by birth, as per the Citizenship Act of Nepal, since the child is found in Nepal and there is no known parent or foreign origin. The child is considered a citizen of Nepal from birth.",
+  "found": true,
+  "seconds": 2.7
+ },
+ "test-34": {
+  "text": "No, individuals are not allowed to convert others to their religion under the Constitution of Nepal. The Constitution protects religious freedom, but it also emphasizes that no one should be forced to adopt a religion, and religious conversion should be voluntary.",
+  "found": true,
+  "seconds": 2.6
+ },
+ "test-35": {
+  "text": "No, a factory cannot hire a child, as child labor is prohibited under Nepal's Constitution and labor laws, which protect children's rights and ensure their education and well-being.",
+  "found": true,
+  "seconds": 2.0
+ },
+ "test-36": {
+  "text": "NOT_FOUND",
+  "found": false,
+  "seconds": 0.3
+ },
+ "test-37": {
+  "text": "In Nepal, a majority of members must be present for a house of parliament to pass a decision. Specifically, at least a majority (more than 50%) of the members present must vote in favor of a resolution. However, the exact fraction may vary slightly depending on the type of decision or procedural rule.",
+  "found": true,
+  "seconds": 3.5
+ },
+ "test-38": {
+  "text": "Chitwan district is in Province No. 2 of Nepal.",
+  "found": true,
+  "seconds": 0.9
+ },
+ "test-39": {
+  "text": "In Nepal, the local government (municipalities and rural municipalities) is primarily responsible for maintaining rural and agricultural roads, as per the Constitution of Nepal and the National Road Development Policy. The government at the local level manages these roads, with support from the central government for funding and planning.",
+  "found": true,
+  "seconds": 3.3
+ },
+ "test-40": {
+  "text": "In Nepal, the federal government is responsible for issuing passports and managing visas, with the Ministry of Foreign Affairs overseeing these functions. This authority is exercised at the federal level, not by provincial or local governments.",
+  "found": true,
+  "seconds": 2.3
+ },
+ "test-41": {
+  "text": "The Constitution of Nepal does not specify a monthly minimum wage. Minimum wage regulations are typically set by legislative or executive bodies, not the Constitution itself.",
+  "found": true,
+  "seconds": 1.7
+ },
+ "test-42": {
+  "text": "Nepal does not have a federal income tax system for salaried workers; instead, it has a progressive tax structure under the Income Tax Act, where the tax rate depends on the individual's income level. As of the latest available information, salaried workers in Nepal typically pay income tax based on their total income, with rates ranging from 0% to 20%, depending on the income bracket. The exact percentage varies annually and is determined by the Nepal Revenue Authority.",
+  "found": true,
+  "seconds": 5.4
+ },
+ "test-43": {
+  "text": "The age requirement to get a motorcycle licence in Nepal is 18 years. However, individuals aged 16 to 17 may obtain a provisional licence with certain restrictions. For the full licence, the minimum age is 18.",
+  "found": true,
+  "seconds": 2.8
+ },
+ "test-44": {
+  "text": "The cost of a passport in Nepal varies by type and application method, but as of 2023, the standard passport application costs NPR 1,500 (approximately USD 12) for adults. For specific or updated fees, it's best to check the official website of the Nepal Passport Office.",
+  "found": true,
+  "seconds": 3.6
+ },
+ "test-45": {
+  "text": "The Constitution of Nepal does not specify a fixed number of years in prison for murder. Penalties for murder are determined by the Criminal Procedure Code and other laws, which can result in a sentence of 20 years or more, depending on the circumstances.",
+  "found": true,
+  "seconds": 2.8
+ },
+ "test-46": {
+  "text": "As of my last update in June 2024, the Prime Minister of Nepal is Pushpa Kamal Singhawa. However, for the most current and accurate information, please consult a reliable and up-to-date source.",
+  "found": true,
+  "seconds": 2.6
+ },
+ "test-47": {
+  "text": "As of 2023, the population of Nepal is approximately 29.7 million.",
+  "found": true,
+  "seconds": 1.2
+ },
+ "test-48": {
+  "text": "Under the Constitution of Nepal, there is no specific mention of the number of days of paid maternity leave. The details are governed by the Maternity and Parental Leave Act, which provides for 12 weeks (approximately 84 days) of paid maternity leave.",
+  "found": true,
+  "seconds": 3.0
+ },
+ "test-49": {
+  "text": "The legal minimum age for marriage in Nepal is 18 years for both boys and girls, as stipulated by the Nepalese Constitution and the Marriage Act. However, in certain cases, such as in cases of medical necessity or with the consent of both parties and approval from a court, marriage may occur at a younger age.",
+  "found": true,
+  "seconds": 3.7
+ },
+ "test-50": {
+  "text": "The Constitution of Nepal does not specify speed limits on highways. Speed limits are typically determined by traffic laws, not constitutional provisions.",
+  "found": true,
+  "seconds": 1.5
+ },
+ "test-51": {
+  "text": "Nepal does not have a single, universally applied VAT rate as defined in its Constitution. The Constitution of Nepal does not specify a VAT rate. NOT_FOUND",
+  "found": false,
+  "seconds": 1.8
+ },
+ "test-52": {
+  "text": "As of now, the most recent general election in Nepal was held in 2022. The Nepali Congress party won the most seats in that election, securing 146 seats in the 275-member House of Representatives.",
+  "found": true,
+  "seconds": 2.8
+ },
+ "test-53": {
+  "text": "NOT_FOUND",
+  "found": false,
+  "seconds": 0.2
+ },
+ "test-54": {
+  "text": "Mount Everest is 8,848.86 meters (29,031.7 feet) tall. This height is the most recently measured and officially recognized value as of 2020.",
+  "found": true,
+  "seconds": 2.5
+ },
+ "test-55": {
+  "text": "The Prime Minister of Nepal receives a monthly salary of NPR 120,000 (approximately USD 600 as of recent reports), as stipulated under the Constitution of Nepal. This figure may be subject to revision based on government announcements or legislative changes.",
+  "found": true,
+  "seconds": 3.1
+ },
+ "test-56": {
+  "text": "As of the most recent data, the Nepal Army has approximately 200,000 soldiers. However, the exact number may vary slightly due to annual restructuring and recruitment changes.",
+  "found": true,
+  "seconds": 2.2
+ },
+ "test-57": {
+  "text": "To register a private company in Nepal, you need to submit the following documents: a registered name application, a memorandum and articles of association, a declaration of the company's purpose, a list of directors and shareholders, a copy of the identity proof of directors and shareholders, and a form of the company's registered address. You also need to file the application with the Registrar of Companies (RoC) and pay the required government fees.",
+  "found": true,
+  "seconds": 4.9
+ },
+ "test-58": {
+  "text": "The Constitution of Nepal does not specify a retirement age for civil servants. Retirement age and related policies are generally determined by government regulations or rules, not directly by the Constitution.",
+  "found": true,
+  "seconds": 2.0
+ },
+ "test-59": {
+  "text": "Nepal does not have a specific constitutional provision that mandates notice periods for eviction of tenants. The rules regarding eviction are governed by the Tenancy Act and local laws, which may vary by region. Therefore, the required notice period depends on the specific tenancy law in the jurisdiction, and is not uniformly defined in the Constitution of Nepal. NOT_FOUND",
+  "found": false,
+  "seconds": 3.9
+ },
+ "test-60": {
+  "text": "In Nepal, a couple can get divorced on grounds such as irreconcilable differences, cruelty, desertion, failure to provide maintenance, or mental illness, as provided under the Marriage Act, 2004, which is the legal framework for divorce in Nepal. The process may also involve a court order or mutual agreement, depending on the circumstances.",
+  "found": true,
+  "seconds": 4.0
+ }
+}

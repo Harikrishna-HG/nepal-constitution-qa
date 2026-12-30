@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cu126
+accelerate==1.16.0
+beautifulsoup4==4.15.0
+bitsandbytes==0.51.0
+fastapi==0.170.6
+httpx==0.29.0
+numpy==2.6.0
+pytest==9.2.0
+streamlit==1.69.0
+torch==2.14.1+cu126
+transformers==5.27.1
+uvicorn==0.58.0

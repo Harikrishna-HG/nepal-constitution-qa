@@ -1,0 +1,14 @@
+{
+ "test-english": {
+  "test-32": "Contradicts itself: opens with 'may be elected', then says not eligible"
+ },
+ "test-nepali": {
+  "test-32": "Says yes; Article 291 says no unless the residence permit was given up three months earlier",
+  "test-34": "Question mistranslated as changing one's own religion, so it answers a different question",
+  "test-40": "Question mistranslated as being about the Rajya Sabha and Lok Sabha"
+ },
+ "test-memory": {
+  "test-08": "Says local bodies vote for the President; it is the Provincial Assemblies",
+  "test-17": "Says two terms of six years; it is six years"
+ }
+}

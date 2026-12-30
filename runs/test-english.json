@@ -1,0 +1,920 @@
+{
+ "test-01": {
+  "text": "The House of Representatives has a total of two hundred and seventy-five members. [Article 84]",
+  "found": true,
+  "cited": [
+   "Article 84"
+  ],
+  "query": "How many members does the House of Representatives have?",
+  "given": [
+   "Article 84",
+   "Article 83",
+   "Article 91",
+   "Article 97",
+   "Article 86"
+  ],
+  "seconds": 2.6
+ },
+ "test-02": {
+  "text": "To vote for the House of Representatives, a Nepali citizen must have attained the age of eighteen years. [Article 84]",
+  "found": true,
+  "cited": [
+   "Article 84"
+  ],
+  "query": "How old do you have to be to vote for the House of Representatives?",
+  "given": [
+   "Article 84",
+   "Article 91",
+   "Article 85",
+   "Article 164",
+   "Article 64"
+  ],
+  "seconds": 2.4
+ },
+ "test-03": {
+  "text": "The minimum age to become President is 45 years. [Article 64]",
+  "found": true,
+  "cited": [
+   "Article 64"
+  ],
+  "query": "What is the minimum age to become President?",
+  "given": [
+   "Article 64",
+   "Article 63",
+   "Article 242",
+   "Article 164",
+   "Article 258"
+  ],
+  "seconds": 1.9
+ },
+ "test-04": {
+  "text": "The President stays in office for five years as per Article 63(1). [Article 63]",
+  "found": true,
+  "cited": [
+   "Article 63"
+  ],
+  "query": "How many years does the President stay in office?",
+  "given": [
+   "Article 63",
+   "Article 65",
+   "Article 242",
+   "Article 68",
+   "Article 64"
+  ],
+  "seconds": 2.0
+ },
+ "test-05": {
+  "text": "No, a law shall not allow the death penalty because Article 16(2) explicitly states that no law shall be made for capital punishment. [Article 16]",
+  "found": true,
+  "cited": [
+   "Article 16"
+  ],
+  "query": "Can a law allow the death penalty?",
+  "given": [
+   "Article 16",
+   "Article 22",
+   "Article 45",
+   "Article 20",
+   "Article 101"
+  ],
+  "seconds": 2.6
+ },
+ "test-06": {
+  "text": "Someone who is arrested must be produced before a judicial authority within twenty-four hours after the arrest, excluding the time necessary for the journey from the time and place of arrest to such authority. [Article 20(3)]",
+  "found": true,
+  "cited": [
+   "Article 20"
+  ],
+  "query": "How soon must someone who is arrested be brought before a judge?",
+  "given": [
+   "Article 20",
+   "Article 140",
+   "Article 300",
+   "Article 142",
+   "Article 153"
+  ],
+  "seconds": 3.8
+ },
+ "test-07": {
+  "text": "School education is free up to the secondary level. [Article 31]",
+  "found": true,
+  "cited": [
+   "Article 31"
+  ],
+  "query": "Up to what level is school education free?",
+  "given": [
+   "Article 31",
+   "Article 39",
+   "Schedule 8",
+   "Article 51",
+   "Article 40"
+  ],
+  "seconds": 2.2
+ },
+ "test-08": {
+  "text": "The President is elected by an electoral college consisting of voting members of the Federal Parliament and the members of Provincial Assembly. [Article 62]",
+  "found": true,
+  "cited": [
+   "Article 62"
+  ],
+  "query": "Who elects the President?",
+  "given": [
+   "Article 62",
+   "Article 70",
+   "Article 64",
+   "Article 297",
+   "Article 62"
+  ],
+  "seconds": 2.5
+ },
+ "test-09": {
+  "text": "A candidate for the National Assembly must be at least twenty-one years old. This is specified in Article 222(6)(b), which states that a person must have attained twenty-one years of age to be eligible for the post of member of the Village Assembly, and similar qualifications are implied for National Assembly members through the general eligibility criteria. [Article 222]",
+  "found": true,
+  "cited": [
+   "Article 222"
+  ],
+  "query": "How old must a candidate for the National Assembly be?",
+  "given": [
+   "Article 222",
+   "Article 86",
+   "Article 92",
+   "Article 255",
+   "Article 64"
+  ],
+  "seconds": 5.4
+ },
+ "test-10": {
+  "text": "There are fifty-nine members in the National Assembly. [Article 86]",
+  "found": true,
+  "cited": [
+   "Article 86"
+  ],
+  "query": "How many members are there in the National Assembly?",
+  "given": [
+   "Article 86",
+   "Article 97",
+   "Article 92",
+   "Article 248",
+   "Article 83"
+  ],
+  "seconds": 1.8
+ },
+ "test-11": {
+  "text": "Parliament can first bring a no-confidence motion against the Prime Minister after two years of their appointment. [Article 100(4)]",
+  "found": true,
+  "cited": [
+   "Article 100"
+  ],
+  "query": "How long after a Prime Minister is appointed can parliament first bring a no-confidence motion?",
+  "given": [
+   "Article 100",
+   "Article 100",
+   "Article 298",
+   "Article 188",
+   "Article 76"
+  ],
+  "seconds": 2.8
+ },
+ "test-12": {
+  "text": "A motion of impeachment against the President requires at least one-fourth majority of the total number of members of the House of Representatives to be moved, and if passed by at least two-thirds majority of the total number of members in a joint session of both Houses of Federal Parliament, the President shall be relieved of office. [Article 101]",
+  "found": true,
+  "cited": [
+   "Article 101"
+  ],
+  "query": "What majority is needed to remove the President by impeachment?",
+  "given": [
+   "Article 101",
+   "Article 101",
+   "Article 65",
+   "Article 297",
+   "Article 68"
+  ],
+  "seconds": 4.6
+ },
+ "test-13": {
+  "text": "A Prime Minister leading a coalition has 30 days to win a vote of confidence, as stated in clause (4) of Article 76, which requires the Prime Minister appointed under clause (2) to obtain a vote of confidence within 30 days of appointment. [Article 76]",
+  "found": true,
+  "cited": [
+   "Article 76"
+  ],
+  "query": "How many days does a Prime Minister leading a coalition have to win a vote of confidence?",
+  "given": [
+   "Article 76",
+   "Article 76",
+   "Article 100",
+   "Article 168",
+   "Article 298"
+  ],
+  "seconds": 4.7
+ },
+ "test-14": {
+  "text": "The President can issue an ordinance when parliament is not sitting, on the recommendation of the Council of Ministers. [Article 114]",
+  "found": true,
+  "cited": [
+   "Article 114"
+  ],
+  "query": "Who can issue an ordinance when parliament is not sitting?",
+  "given": [
+   "Article 114",
+   "Article 89",
+   "Article 102",
+   "Article 202",
+   "Article 299"
+  ],
+  "seconds": 2.6
+ },
+ "test-15": {
+  "text": "The Finance Minister of the Government of Nepal must present the annual estimates on the 15th of the month of Jestha (beginning of June) in the Lunar Calendar every year. [Article 119]",
+  "found": true,
+  "cited": [
+   "Article 119"
+  ],
+  "query": "On what date must the finance minister present the annual budget?",
+  "given": [
+   "Article 119",
+   "Article 207",
+   "Article 209",
+   "Article 121",
+   "Article 138"
+  ],
+  "seconds": 3.3
+ },
+ "test-16": {
+  "text": "Apart from the Chief Justice, the Supreme Court can have a maximum of 20 Justices. [Article 129]",
+  "found": true,
+  "cited": [
+   "Article 129"
+  ],
+  "query": "Apart from the Chief Justice, how many permanent judges can the Supreme Court have at most?",
+  "given": [
+   "Article 129",
+   "Article 300",
+   "Article 129",
+   "Article 130",
+   "Article 135"
+  ],
+  "seconds": 2.4
+ },
+ "test-17": {
+  "text": "A Chief Justice can serve for a maximum of six years. [Article 129]",
+  "found": true,
+  "cited": [
+   "Article 129"
+  ],
+  "query": "How long can a Chief Justice serve?",
+  "given": [
+   "Article 129",
+   "Article 130",
+   "Article 131",
+   "Article 140",
+   "Article 136"
+  ],
+  "seconds": 2.0
+ },
+ "test-18": {
+  "text": "Supreme Court judges have to retire at the age of sixty-five years. [Article 131]",
+  "found": true,
+  "cited": [
+   "Article 131"
+  ],
+  "query": "At what age do Supreme Court judges have to retire?",
+  "given": [
+   "Article 146",
+   "Article 135",
+   "Article 131",
+   "Article 130",
+   "Article 149"
+  ],
+  "seconds": 2.1
+ },
+ "test-19": {
+  "text": "The Constitutional Bench comprises the Chief Justice and four other Justices, making a total of five judges. [Article 137(1)]",
+  "found": true,
+  "cited": [
+   "Article 137"
+  ],
+  "query": "How many judges sit on the Constitutional Bench?",
+  "given": [
+   "Article 137",
+   "Article 237",
+   "Article 292",
+   "Article 181",
+   "Article 300"
+  ],
+  "seconds": 2.4
+ },
+ "test-20": {
+  "text": "The Chief Justice chairs the Judicial Council. [Article 153(1)]",
+  "found": true,
+  "cited": [
+   "Article 153"
+  ],
+  "query": "Who chairs the Judicial Council?",
+  "given": [
+   "Article 153",
+   "Article 153",
+   "Article 217",
+   "Article 300",
+   "Article 292"
+  ],
+  "seconds": 1.9
+ },
+ "test-21": {
+  "text": "The President shall appoint a Provincial Head for every province. [Article 163(2)]",
+  "found": true,
+  "cited": [
+   "Article 163"
+  ],
+  "query": "Who appoints the head of a province?",
+  "given": [
+   "Article 163",
+   "Article 195",
+   "Article 168",
+   "Article 165",
+   "Article 184"
+  ],
+  "seconds": 2.0
+ },
+ "test-22": {
+  "text": "Forty per cent of the members of the Provincial Assembly are elected through the proportional representation (PR) election system. [Article 176]",
+  "found": true,
+  "cited": [
+   "Article 176"
+  ],
+  "query": "What share of provincial assembly members is elected by proportional representation?",
+  "given": [
+   "Article 176",
+   "Article 176",
+   "Article 176",
+   "Article 186",
+   "Article 182"
+  ],
+  "seconds": 2.7
+ },
+ "test-23": {
+  "text": "To run for the post of Head of a village council, a person must have attained twenty-one years of age. This is stated in Clause (5)(b) of Article 215. [Article 215]",
+  "found": true,
+  "cited": [
+   "Article 215"
+  ],
+  "query": "How old must you be to run for head of a village council?",
+  "given": [
+   "Article 215",
+   "Article 215",
+   "Article 222",
+   "Article 222",
+   "Article 225"
+  ],
+  "seconds": 3.6
+ },
+ "test-24": {
+  "text": "The Commission for the Investigation of Abuse of Authority consists of a Chief Commissioner and four other Commissioners. Therefore, there are five commissioners in total, including the Chief Commissioner. [Article 238(1)]",
+  "found": true,
+  "cited": [
+   "Article 238"
+  ],
+  "query": "How many commissioners run the anti-corruption commission (CIAA)?",
+  "given": [
+   "Article 238",
+   "Article 238",
+   "Article 238",
+   "Article 239",
+   "Article 261"
+  ],
+  "seconds": 3.5
+ },
+ "test-25": {
+  "text": "The President is the Supreme Commander-in-Chief of the Nepal Army [Article 267(2)].",
+  "found": true,
+  "cited": [
+   "Article 267"
+  ],
+  "query": "Who is the supreme commander of the army?",
+  "given": [
+   "Article 267",
+   "Article 266",
+   "Article 243",
+   "Article 9",
+   "Article 220"
+  ],
+  "seconds": 2.5
+ },
+ "test-26": {
+  "text": "The Prime Minister leads the National Defense Council as its Chairperson. [Article 266]",
+  "found": true,
+  "cited": [
+   "Article 266"
+  ],
+  "query": "Who leads the National Defense Council?",
+  "given": [
+   "Article 266",
+   "Article 267",
+   "Article 284",
+   "Article 255",
+   "Article 250"
+  ],
+  "seconds": 2.2
+ },
+ "test-27": {
+  "text": "A declared state of emergency must be presented before the meetings of both houses of the federal legislature for approval within a month from the date of its issuance. [Article 273(3)]",
+  "found": true,
+  "cited": [
+   "Article 273"
+  ],
+  "query": "How quickly must a declared state of emergency be put to parliament for approval?",
+  "given": [
+   "Article 273",
+   "Article 273",
+   "Article 177",
+   "Article 85",
+   "Article 273"
+  ],
+  "seconds": 3.1
+ },
+ "test-28": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "Is there anything in the constitution that can never be amended?",
+  "given": [
+   "Article 237",
+   "Article 304",
+   "Article 45",
+   "Article 17",
+   "Article 185"
+  ],
+  "seconds": 0.7
+ },
+ "test-29": {
+  "text": "The President has the power to pardon a convicted criminal, suspend, commute, or reduce any sentence imposed by any court, judicial or quasi-judicial body, or administrative officer or authority. [Article 276]",
+  "found": true,
+  "cited": [
+   "Article 276"
+  ],
+  "query": "Who has the power to pardon a convicted criminal?",
+  "given": [
+   "Article 276",
+   "Article 21",
+   "Article 103",
+   "Article 20",
+   "Article 24"
+  ],
+  "seconds": 3.2
+ },
+ "test-30": {
+  "text": "The Prime Minister chairs the Constitutional Council. [Article 284(1)(a)]",
+  "found": true,
+  "cited": [
+   "Article 284"
+  ],
+  "query": "Who chairs the Constitutional Council?",
+  "given": [
+   "Article 284",
+   "Article 284",
+   "Article 153",
+   "Article 153",
+   "Article 292"
+  ],
+  "seconds": 2.2
+ },
+ "test-31": {
+  "text": "The capital of Nepal is Kathmandu. [Article 288]",
+  "found": true,
+  "cited": [
+   "Article 288"
+  ],
+  "query": "What is the capital of Nepal?",
+  "given": [
+   "Article 288",
+   "Article 4",
+   "Article 7",
+   "Article 9",
+   "Schedule 2"
+  ],
+  "seconds": 1.5
+ },
+ "test-32": {
+  "text": "A Nepali citizen with a US green card may be elected to office, as the Constitution does not bar such a person from election or appointment, provided they are a Nepali citizen and meet the other requirements. However, if the citizen has obtained permanent residence permission in a foreign country, they are not eligible for election or appointment unless they waive such permission after three months. Since a US green card is a form of permanent residence, the citizen would not be eligible unless they waive it. [Article 291]",
+  "found": true,
+  "cited": [
+   "Article 291"
+  ],
+  "query": "Can a Nepali citizen with a US green card be elected to office?",
+  "given": [
+   "Article 291",
+   "Article 10",
+   "Article 14",
+   "Article 84",
+   "Article 11"
+  ],
+  "seconds": 6.6
+ },
+ "test-33": {
+  "text": "The child is deemed a citizen of Nepal by descent until the father or mother is traced. [Article 11(4)]",
+  "found": true,
+  "cited": [
+   "Article 11"
+  ],
+  "query": "A baby is found abandoned in Nepal and nobody knows the parents. What citizenship does the child have?",
+  "given": [
+   "Article 14",
+   "Article 11",
+   "Article 12",
+   "Article 11",
+   "Article 289"
+  ],
+  "seconds": 2.4
+ },
+ "test-34": {
+  "text": "No, you are not allowed to convert someone to your religion, as such an act is prohibited and punishable by law under Article 26(3). [Article 26]",
+  "found": true,
+  "cited": [
+   "Article 26"
+  ],
+  "query": "Am I allowed to convert someone to my religion?",
+  "given": [
+   "Article 26",
+   "Article 20",
+   "Article 29",
+   "Article 16",
+   "Article 45"
+  ],
+  "seconds": 2.7
+ },
+ "test-35": {
+  "text": "No, a factory cannot hire a child, as Article 39(4) explicitly states that no child shall be employed in factories, mines, or in any other hazardous works. [Article 39]",
+  "found": true,
+  "cited": [
+   "Article 39"
+  ],
+  "query": "Can a factory hire a child?",
+  "given": [
+   "Article 39",
+   "Article 51",
+   "Schedule 7",
+   "Article 18",
+   "Article 51"
+  ],
+  "seconds": 3.6
+ },
+ "test-36": {
+  "text": "A naturalized citizen must have permanent domicile in Nepal for at least ten years to be appointed to a constitutional post. [Article 289(2)]",
+  "found": true,
+  "cited": [
+   "Article 289"
+  ],
+  "query": "How many years must a naturalized citizen have lived in Nepal to be appointed to a constitutional post?",
+  "given": [
+   "Article 289",
+   "Article 291",
+   "Article 222",
+   "Article 11",
+   "Article 287"
+  ],
+  "seconds": 2.8
+ },
+ "test-37": {
+  "text": "One-fourth of the total number of members of the concerned House must be present before a resolution can be presented for decision. [Article 94]",
+  "found": true,
+  "cited": [
+   "Article 94"
+  ],
+  "query": "What fraction of members must be present before a house of parliament can decide anything?",
+  "given": [
+   "Article 99",
+   "Article 94",
+   "Article 88",
+   "Article 96",
+   "Article 100"
+  ],
+  "seconds": 2.3
+ },
+ "test-38": {
+  "text": "Chitwan district is in Province No. 3. [Schedule 4]",
+  "found": true,
+  "cited": [
+   "Schedule 4"
+  ],
+  "query": "Which province is Chitwan district in?",
+  "given": [
+   "Schedule 4",
+   "Article 176",
+   "Schedule 5",
+   "Article 84",
+   "Schedule 8"
+  ],
+  "seconds": 2.8
+ },
+ "test-39": {
+  "text": "The local level government looks after rural and agricultural roads, as stated in Schedule 8, item (11), which includes \"Local roads, rural roads, agriculture roads, irrigation.\" [Schedule 8]",
+  "found": true,
+  "cited": [
+   "Schedule 8"
+  ],
+  "query": "Which level of government looks after rural and agricultural roads?",
+  "given": [
+   "Article 51",
+   "Schedule 8",
+   "Article 51",
+   "Article 251",
+   "Article 51"
+  ],
+  "seconds": 3.7
+ },
+ "test-40": {
+  "text": "The federal level of government is in charge of passports and visas, as stated in Schedule 5, which lists federal powers including \"citizenship, passport, visa, and immigration.\" [Schedule 5]",
+  "found": true,
+  "cited": [
+   "Schedule 5"
+  ],
+  "query": "Which level of government is in charge of passports and visas?",
+  "given": [
+   "Schedule 5",
+   "Article 51",
+   "Article 302",
+   "Schedule 5",
+   "Article 289"
+  ],
+  "seconds": 3.6
+ },
+ "test-41": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "What is the monthly minimum wage?",
+  "given": [
+   "Schedule 8",
+   "Schedule 6",
+   "Schedule 5",
+   "Article 306",
+   "Article 79"
+  ],
+  "seconds": 1.6
+ },
+ "test-42": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "What percentage of income tax does a salaried worker pay?",
+  "given": [
+   "Schedule 8",
+   "Article 34",
+   "Article 51",
+   "Article 228",
+   "Article 51"
+  ],
+  "seconds": 1.2
+ },
+ "test-43": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "How old do you have to be to get a motorcycle licence?",
+  "given": [
+   "Article 164",
+   "Article 223",
+   "Article 216",
+   "Article 222",
+   "Article 287"
+  ],
+  "seconds": 1.3
+ },
+ "test-44": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "How much does it cost to get a passport?",
+  "given": [
+   "Article 289",
+   "Schedule 5",
+   "Article 111",
+   "Article 87",
+   "Schedule 5"
+  ],
+  "seconds": 2.2
+ },
+ "test-45": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "How many years in prison is the sentence for murder?",
+  "given": [
+   "Article 103",
+   "Article 20",
+   "Article 16",
+   "Article 22",
+   "Article 20"
+  ],
+  "seconds": 1.0
+ },
+ "test-46": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "Who is the current Prime Minister of Nepal?",
+  "given": [
+   "Article 298",
+   "Article 267",
+   "Article 79",
+   "Article 266",
+   "Article 280"
+  ],
+  "seconds": 1.1
+ },
+ "test-47": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "What is the population of Nepal?",
+  "given": [
+   "Article 3",
+   "Article 4",
+   "Article 2",
+   "Schedule 2",
+   "Article 288"
+  ],
+  "seconds": 0.8
+ },
+ "test-48": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "How many days of paid maternity leave do women get?",
+  "given": [
+   "Schedule 7",
+   "Article 38",
+   "Article 252",
+   "Article 252",
+   "Schedule 8"
+  ],
+  "seconds": 1.6
+ },
+ "test-49": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "What is the legal minimum age for marriage?",
+  "given": [
+   "Article 39",
+   "Article 38",
+   "Article 287",
+   "Article 84",
+   "Article 18"
+  ],
+  "seconds": 1.6
+ },
+ "test-50": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "What is the speed limit on highways?",
+  "given": [
+   "Article 51",
+   "Schedule 5",
+   "Schedule 5",
+   "Schedule 8",
+   "Article 270"
+  ],
+  "seconds": 1.6
+ },
+ "test-51": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "What is the VAT rate?",
+  "given": [
+   "Schedule 5",
+   "Schedule 8",
+   "Schedule 6",
+   "Article 60",
+   "Article 210"
+  ],
+  "seconds": 1.6
+ },
+ "test-52": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "Which party won the most seats in the last election?",
+  "given": [
+   "Article 176",
+   "Article 84",
+   "Schedule 8",
+   "Article 271",
+   "Article 299"
+  ],
+  "seconds": 1.5
+ },
+ "test-53": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "What is the fine for throwing rubbish in the street?",
+  "given": [
+   "Article 190",
+   "Article 102",
+   "Article 103",
+   "Schedule 8",
+   "Article 187"
+  ],
+  "seconds": 1.2
+ },
+ "test-54": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "How tall is Mount Everest?",
+  "given": [
+   "Schedule 1",
+   "Article 286",
+   "Article 248",
+   "Schedule 5",
+   "Article 119"
+  ],
+  "seconds": 1.5
+ },
+ "test-55": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "What salary does the Prime Minister receive each month?",
+  "given": [
+   "Article 79",
+   "Article 76",
+   "Article 298",
+   "Article 298",
+   "Article 78"
+  ],
+  "seconds": 4.1
+ },
+ "test-56": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "How many soldiers does the Nepal Army have?",
+  "given": [
+   "Article 267",
+   "Article 268",
+   "Article 266",
+   "Article 243",
+   "Article 9"
+  ],
+  "seconds": 1.3
+ },
+ "test-57": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "Which documents do I need to register a private company?",
+  "given": [
+   "Article 271",
+   "Article 51",
+   "Schedule 9",
+   "Schedule 6",
+   "Schedule 8"
+  ],
+  "seconds": 1.5
+ },
+ "test-58": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "At what age do civil servants retire?",
+  "given": [
+   "Article 242",
+   "Article 41",
+   "Article 130",
+   "Article 131",
+   "Article 149"
+  ],
+  "seconds": 2.0
+ },
+ "test-59": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "How much notice must a landlord give before evicting a tenant?",
+  "given": [
+   "Article 289",
+   "Article 37",
+   "Article 23",
+   "Article 216",
+   "Article 215"
+  ],
+  "seconds": 1.2
+ },
+ "test-60": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "On what grounds can a couple get divorced?",
+  "given": [
+   "Schedule 7",
+   "Article 131",
+   "Article 142",
+   "Article 38",
+   "Article 18"
+  ],
+  "seconds": 4.9
+ }
+}

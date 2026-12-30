@@ -1,0 +1,244 @@
+{
+ "dev-01": {
+  "text": "The House of Representatives serves for a term of five years before a new election is due, unless the term is extended due to a state of emergency. [Article 85]",
+  "found": true,
+  "cited": [
+   "Article 85"
+  ],
+  "query": "How long does the House of Representatives serve before a new election is due?",
+  "given": [
+   "Article 91",
+   "Article 85",
+   "Article 93",
+   "Article 296",
+   "Article 84"
+  ],
+  "seconds": 4.1
+ },
+ "dev-02": {
+  "text": "Yes, the Speaker and Deputy Speaker of the House of Representatives must include a woman, as one of the two positions must be held by a woman, and they must belong to different parties. [Article 91]",
+  "found": true,
+  "cited": [
+   "Article 91"
+  ],
+  "query": "Do the Speaker and Deputy Speaker of the House of Representatives have to include a woman?",
+  "given": [
+   "Article 91",
+   "Article 91",
+   "Article 182",
+   "Article 106",
+   "Article 108"
+  ],
+  "seconds": 3.7
+ },
+ "dev-03": {
+  "text": "The national flag consists of eight triangles of the moon and twelve triangles of the sun. Therefore, the total number of triangles is 8 + 12 = 20. [Schedule 1]",
+  "found": true,
+  "cited": [
+   "Schedule 1"
+  ],
+  "query": "How many triangles make up the national flag?",
+  "given": [
+   "Article 8",
+   "Schedule 1",
+   "Article 9",
+   "Schedule 1",
+   "Schedule 1"
+  ],
+  "seconds": 3.5
+ },
+ "dev-04": {
+  "text": "The Public Service Commission consists of a Chairperson and four other members, making a total of five people. [Article 242(1)]",
+  "found": true,
+  "cited": [
+   "Article 242"
+  ],
+  "query": "How many people sit on the Public Service Commission?",
+  "given": [
+   "Article 242",
+   "Article 243",
+   "Article 242",
+   "Article 243",
+   "Article 244"
+  ],
+  "seconds": 2.8
+ },
+ "dev-05": {
+  "text": "Nepali language written in Devanagiri script is used for official government business. [Article 7]",
+  "found": true,
+  "cited": [
+   "Article 7"
+  ],
+  "query": "Which language is used for official government business?",
+  "given": [
+   "Article 7",
+   "Article 174",
+   "Article 287",
+   "Article 51",
+   "Article 285"
+  ],
+  "seconds": 2.4
+ },
+ "dev-06": {
+  "text": "The term of office of Village Assembly is five years. [Article 225]",
+  "found": true,
+  "cited": [
+   "Article 225"
+  ],
+  "query": "How long is the term of a village assembly?",
+  "given": [
+   "Article 225",
+   "Article 222",
+   "Article 220",
+   "Article 227",
+   "Article 222"
+  ],
+  "seconds": 2.0
+ },
+ "dev-07": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "How many days does the National Assembly have to return a finance bill?",
+  "given": [
+   "Article 111",
+   "Article 111",
+   "Article 201",
+   "Article 113",
+   "Article 198"
+  ],
+  "seconds": 6.6
+ },
+ "dev-08": {
+  "text": "Election commissioners serve for a term of six years from the date of appointment. [Article 245]",
+  "found": true,
+  "cited": [
+   "Article 245"
+  ],
+  "query": "How long do election commissioners serve?",
+  "given": [
+   "Article 245",
+   "Article 246",
+   "Article 245",
+   "Article 286",
+   "Article 245"
+  ],
+  "seconds": 2.6
+ },
+ "dev-09": {
+  "text": "A two-third majority of the total members in the federal legislature is needed to decide that a referendum on matters of national importance should be held. [Article 275(1)]",
+  "found": true,
+  "cited": [
+   "Article 275"
+  ],
+  "query": "What majority of parliament is needed to call a referendum?",
+  "given": [
+   "Article 275",
+   "Article 76",
+   "Article 298",
+   "Article 298",
+   "Article 99"
+  ],
+  "seconds": 3.3
+ },
+ "dev-10": {
+  "text": "No, it is not legal to torture someone who is in custody. The Constitution explicitly prohibits physical or mental torture and cruel, inhuman or degrading treatment of a person in detention [Article 22].",
+  "found": true,
+  "cited": [
+   "Article 22"
+  ],
+  "query": "Is it legal to torture someone who is in custody?",
+  "given": [
+   "Article 22",
+   "Article 20",
+   "Article 101",
+   "Article 45",
+   "Article 20"
+  ],
+  "seconds": 3.5
+ },
+ "dev-11": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "What is the price of petrol in Nepal?",
+  "given": [
+   "Schedule 6",
+   "Article 267",
+   "Article 51",
+   "Article 7",
+   "Article 9"
+  ],
+  "seconds": 1.5
+ },
+ "dev-12": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "What mark do students need to pass the grade 10 exam?",
+  "given": [
+   "Article 31",
+   "Schedule 8",
+   "Article 140",
+   "Schedule 5",
+   "Schedule 5"
+  ],
+  "seconds": 1.8
+ },
+ "dev-13": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "How do I apply for a tax identification (PAN) card?",
+  "given": [
+   "Article 271",
+   "Schedule 8",
+   "Article 251",
+   "Article 269",
+   "Article 14"
+  ],
+  "seconds": 1.4
+ },
+ "dev-14": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "What interest rate do banks pay on savings accounts?",
+  "given": [
+   "Article 122",
+   "Article 210",
+   "Article 125",
+   "Article 213",
+   "Article 110"
+  ],
+  "seconds": 1.0
+ },
+ "dev-15": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "Up to how many weeks of pregnancy is abortion allowed?",
+  "given": [
+   "Article 16",
+   "Article 20",
+   "Article 177",
+   "Schedule 7",
+   "Article 38"
+  ],
+  "seconds": 1.2
+ },
+ "dev-16": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "Which country has the largest embassy in Kathmandu?",
+  "given": [
+   "Schedule 6",
+   "Preamble",
+   "Article 288",
+   "Article 282",
+   "Article 86"
+  ],
+  "seconds": 1.4
+ }
+}

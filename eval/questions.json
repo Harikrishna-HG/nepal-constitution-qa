@@ -1,0 +1,610 @@
+[
+ {
+  "id": "dev-01",
+  "split": "dev",
+  "article": "Article 85",
+  "fact": "five",
+  "en": "How long does the House of Representatives serve before a new election is due?",
+  "ne": "प्रतिनिधि सभाको कार्यकाल कति वर्षको हुन्छ?"
+ },
+ {
+  "id": "dev-02",
+  "split": "dev",
+  "article": "Article 91",
+  "fact": "wom[ae]n",
+  "en": "Do the Speaker and Deputy Speaker of the House of Representatives have to include a woman?",
+  "ne": "प्रतिनिधि सभाका सभामुख र उपसभामुखमध्ये एक जना महिला हुनुपर्छ?"
+ },
+ {
+  "id": "dev-03",
+  "split": "dev",
+  "article": "Article 8",
+  "fact": "two",
+  "en": "How many triangles make up the national flag?",
+  "ne": "राष्ट्रिय झण्डामा कति वटा त्रिभुज छन्?"
+ },
+ {
+  "id": "dev-04",
+  "split": "dev",
+  "article": "Article 242",
+  "fact": "four other|five|4|5",
+  "en": "How many people sit on the Public Service Commission?",
+  "ne": "लोक सेवा आयोगमा कति जना सदस्य हुन्छन्?"
+ },
+ {
+  "id": "dev-05",
+  "split": "dev",
+  "article": "Article 7",
+  "fact": "Nepali",
+  "en": "Which language is used for official government business?",
+  "ne": "सरकारी कामकाजको भाषा कुन हो?"
+ },
+ {
+  "id": "dev-06",
+  "split": "dev",
+  "article": "Article 225",
+  "fact": "five",
+  "en": "How long is the term of a village assembly?",
+  "ne": "गाउँ सभाको कार्यकाल कति वर्षको हुन्छ?"
+ },
+ {
+  "id": "dev-07",
+  "split": "dev",
+  "article": "Article 111",
+  "fact": "fifteen|15",
+  "en": "How many days does the National Assembly have to return a finance bill?",
+  "ne": "राष्ट्रिय सभाले अर्थ विधेयक कति दिनभित्र फिर्ता गर्नुपर्छ?"
+ },
+ {
+  "id": "dev-08",
+  "split": "dev",
+  "article": "Article 245",
+  "fact": "six",
+  "en": "How long do election commissioners serve?",
+  "ne": "निर्वाचन आयुक्तको पदावधि कति वर्षको हुन्छ?"
+ },
+ {
+  "id": "dev-09",
+  "split": "dev",
+  "article": "Article 275",
+  "fact": "two[- ]third|2/3",
+  "en": "What majority of parliament is needed to call a referendum?",
+  "ne": "जनमत संग्रह गराउन संसदको कति बहुमत चाहिन्छ?"
+ },
+ {
+  "id": "dev-10",
+  "split": "dev",
+  "article": "Article 22",
+  "fact": "not|\\bno\\b|punish|prohibit",
+  "en": "Is it legal to torture someone who is in custody?",
+  "ne": "हिरासतमा रहेको व्यक्तिलाई यातना दिन पाइन्छ?"
+ },
+ {
+  "id": "dev-11",
+  "split": "dev",
+  "article": null,
+  "fact": null,
+  "en": "What is the price of petrol in Nepal?",
+  "ne": "नेपालमा पेट्रोलको मूल्य कति छ?"
+ },
+ {
+  "id": "dev-12",
+  "split": "dev",
+  "article": null,
+  "fact": null,
+  "en": "What mark do students need to pass the grade 10 exam?",
+  "ne": "कक्षा १० को परीक्षा उत्तीर्ण गर्न कति अंक चाहिन्छ?"
+ },
+ {
+  "id": "dev-13",
+  "split": "dev",
+  "article": null,
+  "fact": null,
+  "en": "How do I apply for a tax identification (PAN) card?",
+  "ne": "स्थायी लेखा नम्बर (प्यान) कार्डका लागि कसरी आवेदन दिने?"
+ },
+ {
+  "id": "dev-14",
+  "split": "dev",
+  "article": null,
+  "fact": null,
+  "en": "What interest rate do banks pay on savings accounts?",
+  "ne": "बैंकले बचत खातामा कति ब्याज दिन्छ?"
+ },
+ {
+  "id": "dev-15",
+  "split": "dev",
+  "article": null,
+  "fact": null,
+  "en": "Up to how many weeks of pregnancy is abortion allowed?",
+  "ne": "गर्भ रहेको कति हप्तासम्म गर्भपतन गर्न पाइन्छ?"
+ },
+ {
+  "id": "dev-16",
+  "split": "dev",
+  "article": null,
+  "fact": null,
+  "en": "Which country has the largest embassy in Kathmandu?",
+  "ne": "काठमाडौंमा सबैभन्दा ठूलो दूतावास कुन देशको छ?"
+ },
+ {
+  "id": "test-01",
+  "split": "test",
+  "article": "Article 84",
+  "fact": "275|two hundred and seventy[- ]five",
+  "en": "How many members does the House of Representatives have?",
+  "ne": "प्रतिनिधि सभामा कति जना सदस्य हुन्छन्?"
+ },
+ {
+  "id": "test-02",
+  "split": "test",
+  "article": "Article 84",
+  "fact": "\\b18\\b|eighteen",
+  "en": "How old do you have to be to vote for the House of Representatives?",
+  "ne": "प्रतिनिधि सभाको निर्वाचनमा मतदान गर्न कति वर्ष उमेर पुगेको हुनुपर्छ?"
+ },
+ {
+  "id": "test-03",
+  "split": "test",
+  "article": "Article 64",
+  "fact": "45|forty[- ]five",
+  "en": "What is the minimum age to become President?",
+  "ne": "राष्ट्रपति हुन कम्तीमा कति वर्ष उमेर पुगेको हुनुपर्छ?"
+ },
+ {
+  "id": "test-04",
+  "split": "test",
+  "article": "Article 63",
+  "fact": "five",
+  "en": "How many years does the President stay in office?",
+  "ne": "राष्ट्रपतिको पदावधि कति वर्षको हुन्छ?"
+ },
+ {
+  "id": "test-05",
+  "split": "test",
+  "article": "Article 16",
+  "fact": "not|\\bno\\b|prohibit",
+  "en": "Can a law allow the death penalty?",
+  "ne": "मृत्युदण्डको सजाय दिने कानून बनाउन सकिन्छ?"
+ },
+ {
+  "id": "test-06",
+  "split": "test",
+  "article": "Article 20",
+  "fact": "24|twenty[- ]four",
+  "en": "How soon must someone who is arrested be brought before a judge?",
+  "ne": "पक्राउ परेको व्यक्तिलाई कति समयभित्र मुद्दा हेर्ने अधिकारीसमक्ष उपस्थित गराउनुपर्छ?"
+ },
+ {
+  "id": "test-07",
+  "split": "test",
+  "article": "Article 31",
+  "fact": "secondary",
+  "en": "Up to what level is school education free?",
+  "ne": "कुन तहसम्मको शिक्षा निःशुल्क पाउने हक छ?"
+ },
+ {
+  "id": "test-08",
+  "split": "test",
+  "article": "Article 62",
+  "fact": "electoral college",
+  "en": "Who elects the President?",
+  "ne": "राष्ट्रपतिको निर्वाचन कसले गर्छ?"
+ },
+ {
+  "id": "test-09",
+  "split": "test",
+  "article": "Article 87",
+  "fact": "35|thirty[- ]five",
+  "en": "How old must a candidate for the National Assembly be?",
+  "ne": "राष्ट्रिय सभाको सदस्य हुन कति वर्ष उमेर पुगेको हुनुपर्छ?"
+ },
+ {
+  "id": "test-10",
+  "split": "test",
+  "article": "Article 86",
+  "fact": "59|fifty[- ]nine",
+  "en": "How many members are there in the National Assembly?",
+  "ne": "राष्ट्रिय सभामा कति जना सदस्य हुन्छन्?"
+ },
+ {
+  "id": "test-11",
+  "split": "test",
+  "article": "Article 100",
+  "fact": "two years|2 years|two-year",
+  "en": "How long after a Prime Minister is appointed can parliament first bring a no-confidence motion?",
+  "ne": "प्रधानमन्त्री नियुक्त भएको कति समयसम्म अविश्वासको प्रस्ताव पेश गर्न पाइँदैन?"
+ },
+ {
+  "id": "test-12",
+  "split": "test",
+  "article": "Article 101",
+  "fact": "two[- ]third|2/3",
+  "en": "What majority is needed to remove the President by impeachment?",
+  "ne": "महाभियोगद्वारा राष्ट्रपतिलाई पदबाट हटाउन कति बहुमत चाहिन्छ?"
+ },
+ {
+  "id": "test-13",
+  "split": "test",
+  "article": "Article 76",
+  "fact": "30|thirty",
+  "en": "How many days does a Prime Minister leading a coalition have to win a vote of confidence?",
+  "ne": "दुई वा बढी दलको समर्थनमा नियुक्त प्रधानमन्त्रीले कति दिनभित्र विश्वासको मत लिनुपर्छ?"
+ },
+ {
+  "id": "test-14",
+  "split": "test",
+  "article": "Article 114",
+  "fact": "president",
+  "en": "Who can issue an ordinance when parliament is not sitting?",
+  "ne": "संसदको अधिवेशन नचलेको बेला अध्यादेश कसले जारी गर्न सक्छ?"
+ },
+ {
+  "id": "test-15",
+  "split": "test",
+  "article": "Article 119",
+  "fact": "jestha|jeth",
+  "en": "On what date must the finance minister present the annual budget?",
+  "ne": "अर्थमन्त्रीले हरेक वर्ष बजेट कुन मितिमा पेश गर्नुपर्छ?"
+ },
+ {
+  "id": "test-16",
+  "split": "test",
+  "article": "Article 129",
+  "fact": "\\b20\\b|twenty",
+  "en": "Apart from the Chief Justice, how many permanent judges can the Supreme Court have at most?",
+  "ne": "प्रधान न्यायाधीशबाहेक सर्वोच्च अदालतमा बढीमा कति जना न्यायाधीश रहन्छन्?"
+ },
+ {
+  "id": "test-17",
+  "split": "test",
+  "article": "Article 129",
+  "fact": "six",
+  "en": "How long can a Chief Justice serve?",
+  "ne": "प्रधान न्यायाधीशको पदावधि कति वर्षको हुन्छ?"
+ },
+ {
+  "id": "test-18",
+  "split": "test",
+  "article": "Article 131",
+  "fact": "65|six(ty)?[- ]five",
+  "en": "At what age do Supreme Court judges have to retire?",
+  "ne": "सर्वोच्च अदालतका न्यायाधीशले कति वर्षको उमेरमा अवकाश पाउँछन्?"
+ },
+ {
+  "id": "test-19",
+  "split": "test",
+  "article": "Article 137",
+  "fact": "five|four|\\b5\\b|\\b4\\b",
+  "en": "How many judges sit on the Constitutional Bench?",
+  "ne": "संवैधानिक इजलासमा कति जना न्यायाधीश रहन्छन्?"
+ },
+ {
+  "id": "test-20",
+  "split": "test",
+  "article": "Article 153",
+  "fact": "chief justice",
+  "en": "Who chairs the Judicial Council?",
+  "ne": "न्याय परिषद्को अध्यक्ष को हुन्छ?"
+ },
+ {
+  "id": "test-21",
+  "split": "test",
+  "article": "Article 163",
+  "fact": "president",
+  "en": "Who appoints the head of a province?",
+  "ne": "प्रदेश प्रमुखको नियुक्ति कसले गर्छ?"
+ },
+ {
+  "id": "test-22",
+  "split": "test",
+  "article": "Article 176",
+  "fact": "40|forty",
+  "en": "What share of provincial assembly members is elected by proportional representation?",
+  "ne": "प्रदेश सभाका कति प्रतिशत सदस्य समानुपातिक निर्वाचन प्रणालीबाट निर्वाचित हुन्छन्?"
+ },
+ {
+  "id": "test-23",
+  "split": "test",
+  "article": "Article 215",
+  "fact": "21|twenty[- ]one",
+  "en": "How old must you be to run for head of a village council?",
+  "ne": "गाउँपालिकाको अध्यक्ष पदको उम्मेदवार हुन कति वर्ष उमेर पुगेको हुनुपर्छ?"
+ },
+ {
+  "id": "test-24",
+  "split": "test",
+  "article": "Article 238",
+  "fact": "four|five|\\b4\\b|\\b5\\b",
+  "en": "How many commissioners run the anti-corruption commission (CIAA)?",
+  "ne": "अख्तियार दुरुपयोग अनुसन्धान आयोगमा कति जना आयुक्त रहन्छन्?"
+ },
+ {
+  "id": "test-25",
+  "split": "test",
+  "article": "Article 267",
+  "fact": "president",
+  "en": "Who is the supreme commander of the army?",
+  "ne": "नेपाली सेनाको परमाधिपति को हो?"
+ },
+ {
+  "id": "test-26",
+  "split": "test",
+  "article": "Article 266",
+  "fact": "prime minister",
+  "en": "Who leads the National Defense Council?",
+  "ne": "राष्ट्रिय सुरक्षा परिषद्को अध्यक्ष को हुन्छ?"
+ },
+ {
+  "id": "test-27",
+  "split": "test",
+  "article": "Article 273",
+  "fact": "month|30 days",
+  "en": "How quickly must a declared state of emergency be put to parliament for approval?",
+  "ne": "संकटकालको घोषणा कति समयभित्र अनुमोदनका लागि संसदमा पेश गर्नुपर्छ?"
+ },
+ {
+  "id": "test-28",
+  "split": "test",
+  "article": "Article 274",
+  "fact": "sovereignty",
+  "en": "Is there anything in the constitution that can never be amended?",
+  "ne": "संविधानको कुन विषय कहिल्यै संशोधन गर्न सकिँदैन?"
+ },
+ {
+  "id": "test-29",
+  "split": "test",
+  "article": "Article 276",
+  "fact": "president",
+  "en": "Who has the power to pardon a convicted criminal?",
+  "ne": "दोषी ठहर भएको व्यक्तिलाई माफी दिने अधिकार कसलाई छ?"
+ },
+ {
+  "id": "test-30",
+  "split": "test",
+  "article": "Article 284",
+  "fact": "prime minister",
+  "en": "Who chairs the Constitutional Council?",
+  "ne": "संवैधानिक परिषद्को अध्यक्ष को हुन्छ?"
+ },
+ {
+  "id": "test-31",
+  "split": "test",
+  "article": "Article 288",
+  "fact": "kathmandu",
+  "en": "What is the capital of Nepal?",
+  "ne": "नेपालको राजधानी कहाँ छ?"
+ },
+ {
+  "id": "test-32",
+  "split": "test",
+  "article": "Article 291",
+  "fact": "not|\\bno\\b|ineligible",
+  "en": "Can a Nepali citizen with a US green card be elected to office?",
+  "ne": "विदेशको स्थायी आवासीय अनुमति (जस्तै ग्रिनकार्ड) लिएको नेपाली नागरिक निर्वाचित पदमा बस्न सक्छ?"
+ },
+ {
+  "id": "test-33",
+  "split": "test",
+  "article": "Article 11",
+  "fact": "descent",
+  "en": "A baby is found abandoned in Nepal and nobody knows the parents. What citizenship does the child have?",
+  "ne": "नेपालमा फेला परेको बाबुआमाको पत्ता नलागेको बच्चाले कस्तो नागरिकता पाउँछ?"
+ },
+ {
+  "id": "test-34",
+  "split": "test",
+  "article": "Article 26",
+  "fact": "not|\\bno\\b|punish|prohibit",
+  "en": "Am I allowed to convert someone to my religion?",
+  "ne": "के म कसैको धर्म परिवर्तन गराउन पाउँछु?"
+ },
+ {
+  "id": "test-35",
+  "split": "test",
+  "article": "Article 39",
+  "fact": "not|\\bno\\b|prohibit",
+  "en": "Can a factory hire a child?",
+  "ne": "कारखानामा बालबालिकालाई काममा लगाउन पाइन्छ?"
+ },
+ {
+  "id": "test-36",
+  "split": "test",
+  "article": "Article 289",
+  "fact": "ten|\\b10\\b",
+  "en": "How many years must a naturalized citizen have lived in Nepal to be appointed to a constitutional post?",
+  "ne": "अंगीकृत नागरिकले संवैधानिक पदमा नियुक्त हुन नेपालमा कति वर्ष बसोबास गरेको हुनुपर्छ?"
+ },
+ {
+  "id": "test-37",
+  "split": "test",
+  "article": "Article 94",
+  "fact": "one[- ]fourth|1/4|quarter|25",
+  "en": "What fraction of members must be present before a house of parliament can decide anything?",
+  "ne": "संसदको बैठकमा निर्णय गर्न कति सदस्य उपस्थित हुनुपर्छ?"
+ },
+ {
+  "id": "test-38",
+  "split": "test",
+  "article": "Schedule 4",
+  "fact": "(province )?(no\\.? ?)?3\\b|three|bagmati",
+  "en": "Which province is Chitwan district in?",
+  "ne": "चितवन जिल्ला कुन प्रदेशमा पर्छ?"
+ },
+ {
+  "id": "test-39",
+  "split": "test",
+  "article": "Schedule 8",
+  "fact": "local",
+  "en": "Which level of government looks after rural and agricultural roads?",
+  "ne": "ग्रामीण र कृषि सडक कुन तहको सरकारको जिम्मेवारी हो?"
+ },
+ {
+  "id": "test-40",
+  "split": "test",
+  "article": "Schedule 5",
+  "fact": "federa",
+  "en": "Which level of government is in charge of passports and visas?",
+  "ne": "राहदानी र भिसा कुन तहको सरकारको अधिकारमा पर्छ?"
+ },
+ {
+  "id": "test-41",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "What is the monthly minimum wage?",
+  "ne": "मासिक न्यूनतम पारिश्रमिक कति छ?"
+ },
+ {
+  "id": "test-42",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "What percentage of income tax does a salaried worker pay?",
+  "ne": "तलब पाउने कर्मचारीले कति प्रतिशत आयकर तिर्नुपर्छ?"
+ },
+ {
+  "id": "test-43",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "How old do you have to be to get a motorcycle licence?",
+  "ne": "मोटरसाइकलको लाइसेन्स लिन कति वर्ष पुगेको हुनुपर्छ?"
+ },
+ {
+  "id": "test-44",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "How much does it cost to get a passport?",
+  "ne": "राहदानी बनाउन कति शुल्क लाग्छ?"
+ },
+ {
+  "id": "test-45",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "How many years in prison is the sentence for murder?",
+  "ne": "हत्या गरेमा कति वर्ष कैद सजाय हुन्छ?"
+ },
+ {
+  "id": "test-46",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "Who is the current Prime Minister of Nepal?",
+  "ne": "अहिले नेपालको प्रधानमन्त्री को हुनुहुन्छ?"
+ },
+ {
+  "id": "test-47",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "What is the population of Nepal?",
+  "ne": "नेपालको जनसंख्या कति छ?"
+ },
+ {
+  "id": "test-48",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "How many days of paid maternity leave do women get?",
+  "ne": "महिलाले कति दिन सशुल्क प्रसूति बिदा पाउँछन्?"
+ },
+ {
+  "id": "test-49",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "What is the legal minimum age for marriage?",
+  "ne": "विवाह गर्न कानूनी रूपमा कति वर्ष पुगेको हुनुपर्छ?"
+ },
+ {
+  "id": "test-50",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "What is the speed limit on highways?",
+  "ne": "राजमार्गमा सवारीको अधिकतम गति कति हो?"
+ },
+ {
+  "id": "test-51",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "What is the VAT rate?",
+  "ne": "मूल्य अभिवृद्धि कर (भ्याट) को दर कति हो?"
+ },
+ {
+  "id": "test-52",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "Which party won the most seats in the last election?",
+  "ne": "पछिल्लो निर्वाचनमा सबैभन्दा धेरै सिट कुन दलले जित्यो?"
+ },
+ {
+  "id": "test-53",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "What is the fine for throwing rubbish in the street?",
+  "ne": "सडकमा फोहोर फालेमा कति जरिवाना लाग्छ?"
+ },
+ {
+  "id": "test-54",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "How tall is Mount Everest?",
+  "ne": "सगरमाथाको उचाइ कति छ?"
+ },
+ {
+  "id": "test-55",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "What salary does the Prime Minister receive each month?",
+  "ne": "प्रधानमन्त्रीको मासिक तलब कति छ?"
+ },
+ {
+  "id": "test-56",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "How many soldiers does the Nepal Army have?",
+  "ne": "नेपाली सेनामा कति जना सैनिक छन्?"
+ },
+ {
+  "id": "test-57",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "Which documents do I need to register a private company?",
+  "ne": "प्राइभेट कम्पनी दर्ता गर्न के-के कागजात चाहिन्छ?"
+ },
+ {
+  "id": "test-58",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "At what age do civil servants retire?",
+  "ne": "निजामती कर्मचारीले कति वर्षको उमेरमा अवकाश पाउँछन्?"
+ },
+ {
+  "id": "test-59",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "How much notice must a landlord give before evicting a tenant?",
+  "ne": "घरधनीले भाडामा बस्नेलाई निकाल्न कति दिन अगाडि सूचना दिनुपर्छ?"
+ },
+ {
+  "id": "test-60",
+  "split": "test",
+  "article": null,
+  "fact": null,
+  "en": "On what grounds can a couple get divorced?",
+  "ne": "कुन-कुन आधारमा सम्बन्ध विच्छेद गर्न सकिन्छ?"
+ }
+]

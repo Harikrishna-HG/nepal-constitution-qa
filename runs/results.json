@@ -1,0 +1,767 @@
+{
+ "dev": {
+  "search": {
+   "english, keyword": {
+    "top 1": {
+     "n": 10,
+     "hits": 6,
+     "percent": 60.0,
+     "interval": [
+      31.3,
+      83.2
+     ]
+    },
+    "top 3": {
+     "n": 10,
+     "hits": 9,
+     "percent": 90.0,
+     "interval": [
+      59.6,
+      98.2
+     ]
+    },
+    "top 5": {
+     "n": 10,
+     "hits": 9,
+     "percent": 90.0,
+     "interval": [
+      59.6,
+      98.2
+     ]
+    }
+   },
+   "english, meaning": {
+    "top 1": {
+     "n": 10,
+     "hits": 9,
+     "percent": 90.0,
+     "interval": [
+      59.6,
+      98.2
+     ]
+    },
+    "top 3": {
+     "n": 10,
+     "hits": 10,
+     "percent": 100.0,
+     "interval": [
+      72.2,
+      100.0
+     ]
+    },
+    "top 5": {
+     "n": 10,
+     "hits": 10,
+     "percent": 100.0,
+     "interval": [
+      72.2,
+      100.0
+     ]
+    }
+   },
+   "english, hybrid": {
+    "top 1": {
+     "n": 10,
+     "hits": 8,
+     "percent": 80.0,
+     "interval": [
+      49.0,
+      94.3
+     ]
+    },
+    "top 3": {
+     "n": 10,
+     "hits": 9,
+     "percent": 90.0,
+     "interval": [
+      59.6,
+      98.2
+     ]
+    },
+    "top 5": {
+     "n": 10,
+     "hits": 9,
+     "percent": 90.0,
+     "interval": [
+      59.6,
+      98.2
+     ]
+    }
+   },
+   "nepali as written, keyword": {
+    "top 1": {
+     "n": 10,
+     "hits": 0,
+     "percent": 0.0,
+     "interval": [
+      0.0,
+      27.8
+     ]
+    },
+    "top 3": {
+     "n": 10,
+     "hits": 0,
+     "percent": 0.0,
+     "interval": [
+      0.0,
+      27.8
+     ]
+    },
+    "top 5": {
+     "n": 10,
+     "hits": 0,
+     "percent": 0.0,
+     "interval": [
+      0.0,
+      27.8
+     ]
+    }
+   },
+   "nepali as written, meaning": {
+    "top 1": {
+     "n": 10,
+     "hits": 6,
+     "percent": 60.0,
+     "interval": [
+      31.3,
+      83.2
+     ]
+    },
+    "top 3": {
+     "n": 10,
+     "hits": 8,
+     "percent": 80.0,
+     "interval": [
+      49.0,
+      94.3
+     ]
+    },
+    "top 5": {
+     "n": 10,
+     "hits": 9,
+     "percent": 90.0,
+     "interval": [
+      59.6,
+      98.2
+     ]
+    }
+   },
+   "nepali as written, hybrid": {
+    "top 1": {
+     "n": 10,
+     "hits": 3,
+     "percent": 30.0,
+     "interval": [
+      10.8,
+      60.3
+     ]
+    },
+    "top 3": {
+     "n": 10,
+     "hits": 9,
+     "percent": 90.0,
+     "interval": [
+      59.6,
+      98.2
+     ]
+    },
+    "top 5": {
+     "n": 10,
+     "hits": 9,
+     "percent": 90.0,
+     "interval": [
+      59.6,
+      98.2
+     ]
+    }
+   },
+   "nepali translated, keyword": {
+    "top 1": {
+     "n": 10,
+     "hits": 8,
+     "percent": 80.0,
+     "interval": [
+      49.0,
+      94.3
+     ]
+    },
+    "top 3": {
+     "n": 10,
+     "hits": 9,
+     "percent": 90.0,
+     "interval": [
+      59.6,
+      98.2
+     ]
+    },
+    "top 5": {
+     "n": 10,
+     "hits": 10,
+     "percent": 100.0,
+     "interval": [
+      72.2,
+      100.0
+     ]
+    }
+   },
+   "nepali translated, meaning": {
+    "top 1": {
+     "n": 10,
+     "hits": 9,
+     "percent": 90.0,
+     "interval": [
+      59.6,
+      98.2
+     ]
+    },
+    "top 3": {
+     "n": 10,
+     "hits": 9,
+     "percent": 90.0,
+     "interval": [
+      59.6,
+      98.2
+     ]
+    },
+    "top 5": {
+     "n": 10,
+     "hits": 10,
+     "percent": 100.0,
+     "interval": [
+      72.2,
+      100.0
+     ]
+    }
+   },
+   "nepali translated, hybrid": {
+    "top 1": {
+     "n": 10,
+     "hits": 9,
+     "percent": 90.0,
+     "interval": [
+      59.6,
+      98.2
+     ]
+    },
+    "top 3": {
+     "n": 10,
+     "hits": 10,
+     "percent": 100.0,
+     "interval": [
+      72.2,
+      100.0
+     ]
+    },
+    "top 5": {
+     "n": 10,
+     "hits": 10,
+     "percent": 100.0,
+     "interval": [
+      72.2,
+      100.0
+     ]
+    }
+   }
+  },
+  "answers": {
+   "english": {
+    "correct": {
+     "n": 10,
+     "hits": 8,
+     "percent": 80.0,
+     "interval": [
+      49.0,
+      94.3
+     ]
+    },
+    "wrong": {
+     "n": 10,
+     "hits": 1,
+     "percent": 10.0,
+     "interval": [
+      1.8,
+      40.4
+     ]
+    },
+    "refused though answerable": {
+     "n": 10,
+     "hits": 1,
+     "percent": 10.0,
+     "interval": [
+      1.8,
+      40.4
+     ]
+    },
+    "refused when unanswerable": {
+     "n": 6,
+     "hits": 6,
+     "percent": 100.0,
+     "interval": [
+      61.0,
+      100.0
+     ]
+    },
+    "median seconds": 2.6,
+    "correct and cites the right article": {
+     "n": 10,
+     "hits": 8,
+     "percent": 80.0,
+     "interval": [
+      49.0,
+      94.3
+     ]
+    }
+   },
+   "nepali": {
+    "correct": {
+     "n": 10,
+     "hits": 8,
+     "percent": 80.0,
+     "interval": [
+      49.0,
+      94.3
+     ]
+    },
+    "wrong": {
+     "n": 10,
+     "hits": 1,
+     "percent": 10.0,
+     "interval": [
+      1.8,
+      40.4
+     ]
+    },
+    "refused though answerable": {
+     "n": 10,
+     "hits": 1,
+     "percent": 10.0,
+     "interval": [
+      1.8,
+      40.4
+     ]
+    },
+    "refused when unanswerable": {
+     "n": 6,
+     "hits": 6,
+     "percent": 100.0,
+     "interval": [
+      61.0,
+      100.0
+     ]
+    },
+    "median seconds": 3.7,
+    "correct and cites the right article": {
+     "n": 10,
+     "hits": 8,
+     "percent": 80.0,
+     "interval": [
+      49.0,
+      94.3
+     ]
+    }
+   }
+  }
+ },
+ "test": {
+  "search": {
+   "english, keyword": {
+    "top 1": {
+     "n": 40,
+     "hits": 24,
+     "percent": 60.0,
+     "interval": [
+      44.6,
+      73.7
+     ]
+    },
+    "top 3": {
+     "n": 40,
+     "hits": 33,
+     "percent": 82.5,
+     "interval": [
+      68.0,
+      91.3
+     ]
+    },
+    "top 5": {
+     "n": 40,
+     "hits": 36,
+     "percent": 90.0,
+     "interval": [
+      76.9,
+      96.0
+     ]
+    }
+   },
+   "english, meaning": {
+    "top 1": {
+     "n": 40,
+     "hits": 34,
+     "percent": 85.0,
+     "interval": [
+      70.9,
+      92.9
+     ]
+    },
+    "top 3": {
+     "n": 40,
+     "hits": 38,
+     "percent": 95.0,
+     "interval": [
+      83.5,
+      98.6
+     ]
+    },
+    "top 5": {
+     "n": 40,
+     "hits": 38,
+     "percent": 95.0,
+     "interval": [
+      83.5,
+      98.6
+     ]
+    }
+   },
+   "english, hybrid": {
+    "top 1": {
+     "n": 40,
+     "hits": 35,
+     "percent": 87.5,
+     "interval": [
+      73.9,
+      94.5
+     ]
+    },
+    "top 3": {
+     "n": 40,
+     "hits": 38,
+     "percent": 95.0,
+     "interval": [
+      83.5,
+      98.6
+     ]
+    },
+    "top 5": {
+     "n": 40,
+     "hits": 38,
+     "percent": 95.0,
+     "interval": [
+      83.5,
+      98.6
+     ]
+    }
+   },
+   "nepali as written, keyword": {
+    "top 1": {
+     "n": 40,
+     "hits": 0,
+     "percent": 0.0,
+     "interval": [
+      0.0,
+      8.8
+     ]
+    },
+    "top 3": {
+     "n": 40,
+     "hits": 0,
+     "percent": 0.0,
+     "interval": [
+      0.0,
+      8.8
+     ]
+    },
+    "top 5": {
+     "n": 40,
+     "hits": 0,
+     "percent": 0.0,
+     "interval": [
+      0.0,
+      8.8
+     ]
+    }
+   },
+   "nepali as written, meaning": {
+    "top 1": {
+     "n": 40,
+     "hits": 23,
+     "percent": 57.5,
+     "interval": [
+      42.2,
+      71.5
+     ]
+    },
+    "top 3": {
+     "n": 40,
+     "hits": 30,
+     "percent": 75.0,
+     "interval": [
+      59.8,
+      85.8
+     ]
+    },
+    "top 5": {
+     "n": 40,
+     "hits": 30,
+     "percent": 75.0,
+     "interval": [
+      59.8,
+      85.8
+     ]
+    }
+   },
+   "nepali as written, hybrid": {
+    "top 1": {
+     "n": 40,
+     "hits": 10,
+     "percent": 25.0,
+     "interval": [
+      14.2,
+      40.2
+     ]
+    },
+    "top 3": {
+     "n": 40,
+     "hits": 19,
+     "percent": 47.5,
+     "interval": [
+      32.9,
+      62.5
+     ]
+    },
+    "top 5": {
+     "n": 40,
+     "hits": 22,
+     "percent": 55.0,
+     "interval": [
+      39.8,
+      69.3
+     ]
+    }
+   },
+   "nepali translated, keyword": {
+    "top 1": {
+     "n": 40,
+     "hits": 20,
+     "percent": 50.0,
+     "interval": [
+      35.2,
+      64.8
+     ]
+    },
+    "top 3": {
+     "n": 40,
+     "hits": 30,
+     "percent": 75.0,
+     "interval": [
+      59.8,
+      85.8
+     ]
+    },
+    "top 5": {
+     "n": 40,
+     "hits": 32,
+     "percent": 80.0,
+     "interval": [
+      65.2,
+      89.5
+     ]
+    }
+   },
+   "nepali translated, meaning": {
+    "top 1": {
+     "n": 40,
+     "hits": 30,
+     "percent": 75.0,
+     "interval": [
+      59.8,
+      85.8
+     ]
+    },
+    "top 3": {
+     "n": 40,
+     "hits": 36,
+     "percent": 90.0,
+     "interval": [
+      76.9,
+      96.0
+     ]
+    },
+    "top 5": {
+     "n": 40,
+     "hits": 37,
+     "percent": 92.5,
+     "interval": [
+      80.1,
+      97.4
+     ]
+    }
+   },
+   "nepali translated, hybrid": {
+    "top 1": {
+     "n": 40,
+     "hits": 28,
+     "percent": 70.0,
+     "interval": [
+      54.6,
+      81.9
+     ]
+    },
+    "top 3": {
+     "n": 40,
+     "hits": 32,
+     "percent": 80.0,
+     "interval": [
+      65.2,
+      89.5
+     ]
+    },
+    "top 5": {
+     "n": 40,
+     "hits": 36,
+     "percent": 90.0,
+     "interval": [
+      76.9,
+      96.0
+     ]
+    }
+   }
+  },
+  "answers": {
+   "memory": {
+    "correct": {
+     "n": 40,
+     "hits": 20,
+     "percent": 50.0,
+     "interval": [
+      35.2,
+      64.8
+     ]
+    },
+    "wrong": {
+     "n": 40,
+     "hits": 15,
+     "percent": 37.5,
+     "interval": [
+      24.2,
+      53.0
+     ]
+    },
+    "refused though answerable": {
+     "n": 40,
+     "hits": 5,
+     "percent": 12.5,
+     "interval": [
+      5.5,
+      26.1
+     ]
+    },
+    "refused when unanswerable": {
+     "n": 20,
+     "hits": 3,
+     "percent": 15.0,
+     "interval": [
+      5.2,
+      36.0
+     ]
+    },
+    "median seconds": 2.3
+   },
+   "english": {
+    "correct": {
+     "n": 40,
+     "hits": 37,
+     "percent": 92.5,
+     "interval": [
+      80.1,
+      97.4
+     ]
+    },
+    "wrong": {
+     "n": 40,
+     "hits": 2,
+     "percent": 5.0,
+     "interval": [
+      1.4,
+      16.5
+     ]
+    },
+    "refused though answerable": {
+     "n": 40,
+     "hits": 1,
+     "percent": 2.5,
+     "interval": [
+      0.4,
+      12.9
+     ]
+    },
+    "refused when unanswerable": {
+     "n": 20,
+     "hits": 20,
+     "percent": 100.0,
+     "interval": [
+      83.9,
+      100.0
+     ]
+    },
+    "median seconds": 2.3,
+    "correct and cites the right article": {
+     "n": 40,
+     "hits": 37,
+     "percent": 92.5,
+     "interval": [
+      80.1,
+      97.4
+     ]
+    }
+   },
+   "nepali": {
+    "correct": {
+     "n": 40,
+     "hits": 32,
+     "percent": 80.0,
+     "interval": [
+      65.2,
+      89.5
+     ]
+    },
+    "wrong": {
+     "n": 40,
+     "hits": 4,
+     "percent": 10.0,
+     "interval": [
+      4.0,
+      23.1
+     ]
+    },
+    "refused though answerable": {
+     "n": 40,
+     "hits": 4,
+     "percent": 10.0,
+     "interval": [
+      4.0,
+      23.1
+     ]
+    },
+    "refused when unanswerable": {
+     "n": 20,
+     "hits": 20,
+     "percent": 100.0,
+     "interval": [
+      83.9,
+      100.0
+     ]
+    },
+    "median seconds": 3.7,
+    "correct and cites the right article": {
+     "n": 40,
+     "hits": 32,
+     "percent": 80.0,
+     "interval": [
+      65.2,
+      89.5
+     ]
+    }
+   }
+  }
+ }
+}

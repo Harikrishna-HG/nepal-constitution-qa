@@ -1,0 +1,244 @@
+{
+ "dev-01": {
+  "text": "The term of office of the House of Representatives is five years, except when the state of emergency is declared, in which case the term may be extended by not more than one year under Federal law. [Article 85]",
+  "found": true,
+  "cited": [
+   "Article 85"
+  ],
+  "query": "How long is the term of office of the House of Representatives?",
+  "given": [
+   "Article 85",
+   "Article 63",
+   "Article 91",
+   "Article 163",
+   "Article 225"
+  ],
+  "seconds": 5.1
+ },
+ "dev-02": {
+  "text": "Yes, the Speaker and Deputy Speaker of the House of Representatives should include one woman, as stated in clause (2) of Article 91, which requires that either the Speaker or the Deputy Speaker shall be a woman. [Article 91]",
+  "found": true,
+  "cited": [
+   "Article 91"
+  ],
+  "query": "The Speaker and Deputy Speaker of the House of Representatives should include one woman?",
+  "given": [
+   "Article 91",
+   "Article 91",
+   "Article 108",
+   "Article 182",
+   "Article 106"
+  ],
+  "seconds": 5.3
+ },
+ "dev-03": {
+  "text": "There are eight triangles of the moon and twelve triangles of the sun in the national flag of Nepal.  \n[Schedule 1]",
+  "found": true,
+  "cited": [
+   "Schedule 1"
+  ],
+  "query": "How many triangles are there in the national flag of Nepal?",
+  "given": [
+   "Article 8",
+   "Schedule 1",
+   "Article 9",
+   "Schedule 2",
+   "Schedule 1"
+  ],
+  "seconds": 3.7
+ },
+ "dev-04": {
+  "text": "The Public Service Commission consists of a Chairperson and four other members, making a total of five members. [Article 242(1)]",
+  "found": true,
+  "cited": [
+   "Article 242"
+  ],
+  "query": "How many members are there in the Public Service Commission?",
+  "given": [
+   "Article 242",
+   "Article 243",
+   "Article 242",
+   "Article 243",
+   "Article 244"
+  ],
+  "seconds": 3.9
+ },
+ "dev-05": {
+  "text": "The official language of government affairs is Nepali language written in Devanagiri script. [Article 7]",
+  "found": true,
+  "cited": [
+   "Article 7"
+  ],
+  "query": "What is the official language of government affairs?",
+  "given": [
+   "Article 287",
+   "Article 158",
+   "Article 287",
+   "Article 7",
+   "Article 285"
+  ],
+  "seconds": 3.6
+ },
+ "dev-06": {
+  "text": "The term of office of the Village Assembly is five years. [Article 225]",
+  "found": true,
+  "cited": [
+   "Article 225"
+  ],
+  "query": "How long is the term of office of the Village Assembly?",
+  "given": [
+   "Article 225",
+   "Article 222",
+   "Article 220",
+   "Article 215",
+   "Article 227"
+  ],
+  "seconds": 3.4
+ },
+ "dev-07": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "How many days does the National Assembly have to return a finance bill?",
+  "given": [
+   "Article 111",
+   "Article 111",
+   "Article 201",
+   "Article 113",
+   "Article 198"
+  ],
+  "seconds": 7.3
+ },
+ "dev-08": {
+  "text": "The term of office of the Chief Election Commissioner and the Election Commissioners is six years from the date of appointment. [Article 245(3)]",
+  "found": true,
+  "cited": [
+   "Article 245"
+  ],
+  "query": "How long is the term of the Election Commissioner?",
+  "given": [
+   "Article 245",
+   "Article 245",
+   "Article 261",
+   "Article 286",
+   "Article 246"
+  ],
+  "seconds": 4.0
+ },
+ "dev-09": {
+  "text": "A two-third majority of the total members in the House of Representatives is required to hold a referendum. [Article 275]",
+  "found": true,
+  "cited": [
+   "Article 275"
+  ],
+  "query": "How many majority of the House of Representatives is required to hold a referendum?",
+  "given": [
+   "Article 275",
+   "Article 84",
+   "Article 76",
+   "Article 84",
+   "Article 91"
+  ],
+  "seconds": 4.3
+ },
+ "dev-10": {
+  "text": "No, a person in detention shall not be subjected to physical or mental torture or be treated in a cruel, inhuman or degrading manner. [Article 22]",
+  "found": true,
+  "cited": [
+   "Article 22"
+  ],
+  "query": "Can a person detained be subjected to torture?",
+  "given": [
+   "Article 22",
+   "Article 23",
+   "Article 20",
+   "Article 103",
+   "Article 187"
+  ],
+  "seconds": 4.1
+ },
+ "dev-11": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "What is the price of petrol in Nepal?",
+  "given": [
+   "Schedule 6",
+   "Article 267",
+   "Article 51",
+   "Article 7",
+   "Article 9"
+  ],
+  "seconds": 2.6
+ },
+ "dev-12": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "How many marks are required to pass the Class 10 exam?",
+  "given": [
+   "Schedule 8",
+   "Schedule 6",
+   "Schedule 7",
+   "Schedule 5",
+   "Schedule 9"
+  ],
+  "seconds": 3.2
+ },
+ "dev-13": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "How to apply for a Permanent Account Number (PAN) card?",
+  "given": [
+   "Article 271",
+   "Article 269",
+   "Article 269",
+   "Article 176",
+   "Article 77"
+  ],
+  "seconds": 2.9
+ },
+ "dev-14": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "How much interest does a bank pay on a savings account?",
+  "given": [
+   "Article 122",
+   "Article 210",
+   "Article 125",
+   "Article 213",
+   "Article 110"
+  ],
+  "seconds": 2.3
+ },
+ "dev-15": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "How many weeks after conception can contraception be used?",
+  "given": [
+   "Article 296",
+   "Article 201",
+   "Schedule 7",
+   "Article 274",
+   "Article 47"
+  ],
+  "seconds": 2.8
+ },
+ "dev-16": {
+  "text": "The Constitution does not seem to answer this question.",
+  "found": false,
+  "cited": [],
+  "query": "Which country has the largest embassy in Kathmandu?",
+  "given": [
+   "Schedule 6",
+   "Preamble",
+   "Article 288",
+   "Article 282",
+   "Article 86"
+  ],
+  "seconds": 2.6
+ }
+}
